@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./javascript.js"></script>
+    <link rel="stylesheet" href="estilo.css">
+    <title>MEM</title>
+</head>
+<body>
+    <h2>Calculadora</h2>
+
+    <p id="display">0</p>
+
+    <div class="calculadora">
+        <button id="7" onclick="Ingresar(7)" value="7">7</button>
+        <button id="8" onclick="Ingresar(8)" value="8">8</button>
+        <button id="9" onclick="Ingresar(9)" value="9">9</button>
+        <button id="/" onclick="IngresarTipoOperacion('/')" value="/">/</button>
+      
+        <button id="4" onclick="Ingresar(4)" value="4">4</button>
+        <button id="5" onclick="Ingresar(5)" value="5">5</button>
+        <button id="6" onclick="Ingresar(6)" value="6">6</button>
+        <button id="*" onclick="IngresarTipoOperacion('*')" value="*">*</button>
+      
+        <button id="1" onclick="Ingresar(1)" value="1">1</button>
+        <button id="2" onclick="Ingresar(2)" value="2">2</button>
+        <button id="3" onclick="Ingresar(3)" value="3">3</button>
+        <button id="-" onclick="IngresarTipoOperacion('-')" value="-">-</button>
+      
+        <button id="0" onclick="Ingresar(0)" value="0">0</button>
+        <button onclick="Calcular(true)">=</button>
+        <button id="+" onclick="IngresarTipoOperacion('+')" value="+">+</button>
+        <button onclick="CambiarElGuardarUltimoResultado()" class="memoria">M+</button>
+        <button onclick="UsarMemoria()" class="memoria">M</button>
+        <button onclick="BorrarUltimoDigito()" class="memoria">=></button>
+        <button onclick="Reiniciar()">C</button>
+      </div>
+      
+
+    <p id="resultado"></p>
+
+</body>
+</html>
